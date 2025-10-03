@@ -1,0 +1,12 @@
+*.skiv
+*_kr.pem
+keystore/me/*.pem
+*.pem
+*.skiv
+*_kr.pem
+keystore/*.pem
+*.pem
+*.skiv
+*_kr.pem
+keystore/me/*.pem
+*.pem
